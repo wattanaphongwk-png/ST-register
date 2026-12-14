@@ -1,9 +1,9 @@
 [
-{"TrainingDate":"2026-12-14","CourseCode":"ST-019","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"ปิดรับ"},
-{"TrainingDate":"2026-12-21","CourseCode":"ST-020","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
-{"TrainingDate":"2026-12-28","CourseCode":"ST-021","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"ปิดรับ"},
-{"TrainingDate":"2027-01-06","CourseCode":"ST-028","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
-{"TrainingDate":"2027-01-11","CourseCode":"ST-029","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
-{"TrainingDate":"2027-01-18","CourseCode":"ST-030","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
-{"TrainingDate":"2027-01-25","CourseCode":"ST-031","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"}
+{"TrainingDate":"2026-12-14","CouseCode":"ST-019","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
+{"TrainingDate":"2026-12-21","CouseCode":"ST-020","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
+{"TrainingDate":"2026-12-28","CouseCode":"ST-021","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"ปิดรับ"},
+{"TrainingDate":"2027-01-06","CouseCode":"ST-028","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
+{"TrainingDate":"2027-01-11","CouseCode":"ST-029","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
+{"TrainingDate":"2027-01-18","CouseCode":"ST-030","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"},
+{"TrainingDate":"2027-01-25","CouseCode":"ST-031","CourseName":"อบรมความปลอดภัยผู้รับเหมา 3 ชม.","Time":"09.00 - 12.00","SlotStatus":"เปิดรับ"}
 ]
